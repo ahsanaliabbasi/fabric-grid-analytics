@@ -1,0 +1,35 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/variableLibrary/definition/variables/1.0.0/schema.json",
+  "variables": [
+    {
+      "name": "env_name",
+      "note": "",
+      "type": "String",
+      "value": "dev"
+    },
+    {
+      "name": "bronze_lakehouse_name",
+      "note": "",
+      "type": "String",
+      "value": "lh_bronze"
+    },
+    {
+      "name": "silver_lakehouse_name",
+      "note": "",
+      "type": "String",
+      "value": "lh_silver"
+    },
+    {
+      "name": "lookback_days",
+      "note": "",
+      "type": "Integer",
+      "value": 3
+    },
+    {
+      "name": "eia_base_url",
+      "note": "",
+      "type": "String",
+      "value": "https://api.eia.gov/v2/"
+    }
+  ]
+}

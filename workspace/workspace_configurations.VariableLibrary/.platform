@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "VariableLibrary",
+    "displayName": "workspace_configurations"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "eb1300da-10b8-94f1-43c4-5d5f6535b7a4"
+  }
+}
